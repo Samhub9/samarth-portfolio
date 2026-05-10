@@ -326,7 +326,7 @@ export default function Portfolio() {
               />
 
               <textarea
-                rows="5"
+                rows={5}
                 placeholder="Your Message"
                 className="w-full rounded-2xl border border-slate-700 bg-slate-950 px-5 py-4 outline-none transition focus:border-blue-500"
               ></textarea>
