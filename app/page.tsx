@@ -310,17 +310,20 @@ export default function Portfolio() {
               >
               <input
                 type="text"
+                name="name"
                 placeholder="Your Name"
                 className="w-full rounded-2xl border border-slate-700 bg-slate-950 px-5 py-4 outline-none transition focus:border-blue-500"
               />
 
               <input
                 type="email"
+                name="email"
                 placeholder="Your Email"
                 className="w-full rounded-2xl border border-slate-700 bg-slate-950 px-5 py-4 outline-none transition focus:border-blue-500"
               />
 
               <textarea
+                name="message"
                 rows={5}
                 placeholder="Your Message"
                 className="w-full rounded-2xl border border-slate-700 bg-slate-950 px-5 py-4 outline-none transition focus:border-blue-500"
