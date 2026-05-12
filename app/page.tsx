@@ -33,8 +33,7 @@ export default function Portfolio() {
     {
       title: "AI-Assisted Portfolio Website (Personal Project)",
       description:
-        "Defined product scope and refined AI-generated PRD and design documentation.",
-        "Applied structured prompting and iterative refinement to accelerate feature development (GitHub Copilot).",
+        "Designed and deployed a responsive personal portfolio website using Next.js, React, and Tailwind CSS while applying AI-assisted development workflows, structured prompting, and GitHub Copilot.",
       tech: ["Next.js", "React", "Tailwind CSS", "GitHub Copilot", "Visual Studio Code"],
     },
     {
@@ -84,9 +83,7 @@ export default function Portfolio() {
           </h2>
 
           <p className="mx-auto mb-10 max-w-3xl text-lg leading-8 text-slate-300">
-              Consultant and software engineer specializing in ServiceNow, 
-              Clear Skye IGA, workflow automation, and enterprise platform engineering. 
-              Currently pursuing M.Sc. Applied Computer Science in Germany.
+              Software engineer and technology consultant with experience in enterprise workflow automation, ServiceNow platform development, and scalable IAM solutions.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -107,12 +104,10 @@ export default function Portfolio() {
 
           <div className="mt-12 flex flex-wrap justify-center gap-3">
             {[
-              [
-                "Enterprise Solutions",
-                "Automation Engineering",
-                "ServiceNow",
-                "Cloud Technologies",
-              ]
+              "Enterprise Solutions",
+              "Automation Engineering",
+              "ServiceNow",
+              "Cloud Technologies",
             ].map((tag) => (
               <span
                 key={tag}
