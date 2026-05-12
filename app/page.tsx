@@ -1,64 +1,55 @@
 export default function Portfolio() {
   const experiences = [
     {
-      company: "Ernst & Young (EY)",
+      company: "Ernst & Young (EY), India",
       role: "Consultant",
-      duration: "Sep 2024 – Present",
+      duration: "Sep 2024 – Oct 2025",
       points: [
-        "Developed 7–9 role provisioning workflows in Clear Skye IGA using ServiceNow catalog items.",
-        "Reduced manual access fulfilment effort by ~30% while delivering 100+ Jira story points in Agile teams.",
-        "Built ServiceNow dashboards and reports for real-time ticket and agent performance tracking.",
+        "Developed 7–9 role and membership provisioning workflows in Clear Skye IGA using ServiceNow catalog items, automating Active Directory group assignments  and reducing manual access fulfilment effort by ~30% while delivering 100+ Jira story points in an Agile team.",
+        "Built 3 custom ServiceNow dashboards and reports for real-time ticket and agent performance tracking.",
       ],
     },
     {
-      company: "Accenture Technology Solutions",
+      company: "Accenture Technology Solutions, India",
       role: "Infra Transformation Analyst",
       duration: "Dec 2023 – Sep 2024",
       points: [
-        "Developed ServiceNow enhancements across ITSM and HRSD using Record Producers, SLAs, and approval workflows.",
-        "Built backend customizations using Flow Designer, Scheduled Jobs, Transform Maps, and GlideRecord.",
-        "Implemented automation solutions for 100+ enterprise users.",
+        "Developed ServiceNow enhancements across ITSM and HRSD, implementing Record Producers, SLAs, approval workflows, and automation solutions for 100+ users",
+        "Built backend customizations using Flow Designer, Scheduled Jobs, Transform Maps, and GlideRecord scripting while resolving platform enhancement requests.",
       ],
     },
     {
-      company: "Accenture Technology Solutions",
+      company: "Accenture Technology Solutions, India",
       role: "Associate Software Engineer",
       duration: "Oct 2021 – Nov 2023",
       points: [
-        "Supported ServiceNow ITSM and HRSD operations for UK, Europe, and APAC users.",
-        "Handled weekly incidents, change requests, and service requests in enterprise environments.",
-        "Managed update set migrations across Dev, Test, Pre-Prod, Prod, and sandbox environments.",
+        "Supported ServiceNow ITSM and HRSD operations by handling 10-15 weekly incidents, service requests, and change requests for users across the UK, Europe, and APAC regions.",
+        "Managed update set migrations across Dev, Test, Pre-Prod, Prod, and sandbox environments to support stable release cycles.",
       ],
     },
   ];
 
   const projects = [
     {
-      title: "Access4You – Clear Skye IGA Automation",
+      title: "AI-Assisted Portfolio Website (Personal Project)",
       description:
-        "Built enterprise identity governance workflows using ServiceNow and Clear Skye IGA for automated access provisioning and approval orchestration.",
-      tech: ["ServiceNow", "Clear Skye IGA", "Flow Designer", "IAM"],
+        "Defined product scope and refined AI-generated PRD and design documentation.",
+        "Applied structured prompting and iterative refinement to accelerate feature development (GitHub Copilot).",
+      tech: ["Next.js", "React", "Tailwind CSS", "GitHub Copilot", "Visual Studio Code"],
     },
     {
-      title: "AI-Assisted Portfolio Website",
+      title: "Railway Database Management System, Bachelor's Project",
       description:
-        "Applied structured prompting and GitHub Copilot-assisted development to accelerate portfolio delivery from PRD to deployment.",
-      tech: ["React", "Next.js", "Tailwind", "GitHub Copilot"],
-    },
-    {
-      title: "Railway Database Management System",
-      description:
-        "Designed and implemented a relational database for Indian Railways using Oracle 10G, SQL, and Java.",
+        "Designed and developed a relational database system for Indian Railways using Oracle 10G, SQL, and Java, including ER modelling, schema mapping, and application integration.",
       tech: ["Oracle 10G", "SQL", "Java"],
     },
   ];
 
   const skills = {
-    ServiceNow: ["ITSM", "HRSD", "Flow Designer", "Catalog Items", "Record Producers"],
-    "IAM & Governance": ["Clear Skye IGA", "RBAC", "Provisioning", "Access Governance"],
     Programming: ["JavaScript", "Python", "SQL"],
-    "Workflow & DevOps": ["Git", "Jira", "Agile", "ITIL"],
-    "AI Tools": ["GitHub Copilot", "GPT", "Prompt Engineering"],
+    ServiceNow: ["ITSM", "HRSD", "IAM"],
+    AI: ["GitHub Copilot", "Agents", "GPT", "Prompting"],
+    Workflow: ["Git", "JIRA", "Agile", "ITIL", "MS Office"],
   };
 
   return (
@@ -81,7 +72,7 @@ export default function Portfolio() {
       <section className="flex min-h-screen items-center justify-center px-6 pt-20">
         <div className="max-w-5xl text-center">
           <div className="mb-6 inline-flex rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-2 text-sm text-blue-300">
-            Open to Working Student & Full-Time Opportunities in Germany
+            Open to Working Student Opportunities in Germany
           </div>
 
           <h1 className="mb-6 text-5xl font-extrabold tracking-tight md:text-7xl">
@@ -89,13 +80,13 @@ export default function Portfolio() {
           </h1>
 
           <h2 className="mb-6 text-2xl font-semibold text-blue-400 md:text-3xl">
-            ServiceNow & Identity Governance Engineer
+            Software Engineer & Technology Consultant
           </h2>
 
           <p className="mx-auto mb-10 max-w-3xl text-lg leading-8 text-slate-300">
-            Consultant and software engineer specializing in ServiceNow, Clear Skye IGA,
-            workflow automation, and enterprise platform engineering. Currently pursuing
-            M.Sc. Applied Computer Science in Germany.
+              Consultant and software engineer specializing in ServiceNow, 
+              Clear Skye IGA, workflow automation, and enterprise platform engineering. 
+              Currently pursuing M.Sc. Applied Computer Science in Germany.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -116,11 +107,12 @@ export default function Portfolio() {
 
           <div className="mt-12 flex flex-wrap justify-center gap-3">
             {[
-              "EY",
-              "ServiceNow",
-              "Clear Skye IGA",
-              "IAM",
-              "Germany",
+              [
+                "Enterprise Solutions",
+                "Automation Engineering",
+                "ServiceNow",
+                "Cloud Technologies",
+              ]
             ].map((tag) => (
               <span
                 key={tag}
@@ -161,7 +153,7 @@ export default function Portfolio() {
                 <div>
                   <p className="font-semibold">M.Sc. Applied Computer Science</p>
                   <p>Hochschule Schmalkalden, Germany</p>
-                  <p className="text-sm text-slate-400">2025 – Present</p>
+                  <p className="text-sm text-slate-400">Expected Graduation: Nov 2027</p>
                 </div>
                 <div>
                   <p className="font-semibold">B.E. Information Science & Engineering</p>
@@ -289,9 +281,8 @@ export default function Portfolio() {
           <div className="mb-10 h-1 w-24 rounded bg-blue-500"></div>
 
           <p className="mb-10 text-lg leading-8 text-slate-300">
-            I am actively looking for working student, internship, and full-time
-            opportunities in Germany in ServiceNow, workflow automation, and software
-            engineering.
+              Currently seeking working student and internship opportunities in software engineering, 
+              enterprise technology, and automation-focused roles in Germany.
           </p>
 
           <div className="grid gap-8 md:grid-cols-2">
@@ -309,6 +300,11 @@ export default function Portfolio() {
               <div>
                 <p className="text-sm uppercase tracking-wide text-slate-500">LinkedIn</p>
                 <p className="text-lg">linkedin.com/in/samarth-prasad</p>
+              </div>
+
+              <div>
+                <p className="text-sm uppercase tracking-wide text-slate-500">GitHub</p>
+                <p className="text-lg">github.com/Samhub9</p>
               </div>
             </div>
 
