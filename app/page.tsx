@@ -5,7 +5,7 @@ export default function Portfolio() {
       role: "Consultant",
       duration: "Sep 2024 – Oct 2025",
       points: [
-        "Developed 7–9 role and membership provisioning workflows in Clear Skye IGA using ServiceNow catalog items, automating Active Directory group assignments  and reducing manual access fulfilment effort by ~30% while delivering 100+ Jira story points in an Agile team.",
+        "Developed 7–9 role and membership provisioning workflows in Clear Skye IGA using ServiceNow catalog items, automating Active Directory group assignments andreducing manual access fulfilment effort by ~30% while delivering 100+ Jira story points in an Agile team.",
         "Built 3 custom ServiceNow dashboards and reports for real-time ticket and agent performance tracking.",
       ],
     },
@@ -83,7 +83,7 @@ export default function Portfolio() {
           </h2>
 
           <p className="mx-auto mb-10 max-w-3xl text-lg leading-8 text-slate-300">
-              Software engineer and technology consultant with experience in enterprise workflow automation, ServiceNow platform development, and scalable IAM solutions.
+              Experienced in enterprise workflow automation, ServiceNow platform development, and scalable IAM solutions.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
@@ -303,7 +303,11 @@ export default function Portfolio() {
               </div>
             </div>
 
-            <form className="space-y-4">
+            <form
+                action="https://formspree.io/f/meennljk"
+                method="POST"
+                className="space-y-4"
+              >
               <input
                 type="text"
                 placeholder="Your Name"
